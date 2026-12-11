@@ -20,7 +20,7 @@ BEGIN
     BEGIN
         BLOCK "040904B0"
         BEGIN
-            VALUE "CompanyName",      "RIP Contributors"
+            VALUE "CompanyName",      "RIP"
             VALUE "FileDescription",  "RIP - Rust Interrupt Policy"
             VALUE "FileVersion",      "0.1.0.0"
             VALUE "InternalName",     "rip"
