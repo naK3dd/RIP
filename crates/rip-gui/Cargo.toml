@@ -1,0 +1,25 @@
+[package]
+name = "rip-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "GPUI desktop application for RIP — Rust Interrupt Policy"
+
+[[bin]]
+name = "rip"
+path = "src/main.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow.workspace = true
+gpui-kit.workspace = true
+rfd.workspace = true
+rip-core.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+[target.'cfg(windows)'.build-dependencies]
+embed-resource.workspace = true

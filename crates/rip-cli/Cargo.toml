@@ -1,0 +1,21 @@
+[package]
+name = "rip-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Headless CLI for RIP — Rust Interrupt Policy"
+
+[[bin]]
+name = "rip-cli"
+path = "src/main.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+rip-core.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
